@@ -1,2 +1,21 @@
-# manufacturing-line-productivity-improvement
-A project management portfolio project focused on assessing manufacturing line productivity, analysing downtime factors, developing improvement recommendations and planning project execution using Jira, Confluence, Excel and structured project documentation.
+manufacturing-line-productivity-improvement/
+│
+├── README.md
+│
+├── 01_Project_Charter/
+│   └── Project_Charter.pdf
+│
+├── 02_Project_Documentation/
+│   └── Consolidated_Project_Management_Report.docx
+│
+├── 03_Project_Planning/
+│   └── Project_Management_Workbook.xlsx
+│
+├── 04_Project_Presentation/
+│   └── Final_Project_Presentation.pptx
+│
+├── 05_Jira_Evidence/
+│   └── Jira_Screenshots.pdf
+│
+└── 06_Confluence_Documentation/
+    └── Confluence_Project_Space_Link.md
